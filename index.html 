@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Practical - 9</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">PRACTICAL - 9</div>
+    <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#team">TEAM</a></li>
+        <li><a href="#tech">TECHNOLOGIES</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <h1>PRACTICAL - 9</h1>
+</section>
+
+<!-- TEAM SECTION -->
+<section class="team" id="team">
+    <h2>Team Members</h2>
+    <div class="team-container">
+        <div class="member red"></div>
+        <div class="member blue"></div>
+        <div class="member teal"></div>
+        <div class="member beige"></div>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <div class="about-container">
+        <div class="about-left">
+            <h3>About Projects</h3>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Repellat explicabo laboriosam veritatis accusantium.
+                Libero iste quo nam sequi nulla.
+            </p>
+        </div>
+        <div class="about-right">
+            <div class="project">Project-1</div>
+            <div class="project">Project-2</div>
+        </div>
+    </div>
+</section>
+
+<!-- TECHNOLOGIES SECTION -->
+<section class="technologies" id="tech">
+    <h2>Technologies Used</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Introduction to HTML</h3>
+            <p>Basic structure of web pages.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <h3>Introduction to CSS</h3>
+            <p>Styling web pages beautifully.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <h3>Introduction to JavaScript</h3>
+            <p>Add interactivity to websites.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <h3>Introduction to Bootstrap</h3>
+            <p>Responsive design framework.</p>
+            <button>Read More</button>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact</h2>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Website Template for Practical-9</p>
+    <a href="#home">Back to top</a>
+</footer>
+
+</body>
+</html>
